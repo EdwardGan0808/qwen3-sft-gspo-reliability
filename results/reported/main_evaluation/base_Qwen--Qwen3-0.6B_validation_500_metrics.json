@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "split": "validation",
+  "seed": 42,
+  "num_examples": 500,
+  "valid_format_count": 471,
+  "valid_format_rate": 0.942,
+  "correct_count": 256,
+  "exact_match_accuracy": 0.512,
+  "relaxed_correct_count": 268,
+  "relaxed_exact_match_accuracy": 0.536,
+  "average_output_tokens": 123.67,
+  "average_latency_seconds": 2.3331337466000512,
+  "batch_size": 2,
+  "max_new_tokens": 512,
+  "dtype": "torch.bfloat16",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti"
+}

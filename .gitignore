@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+*.token
+credentials.json
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Hugging Face cache
+.cache/
+huggingface/
+hub/
+
+# Model weights and checkpoints
+outputs/
+checkpoints/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Generated datasets
+data/raw/
+data/processed/
+data/cache/
+
+# Logs
+wandb/
+runs/
+logs/
+*.log
+
+# Notebook cache
+.ipynb_checkpoints/
+
+# Ignore uncurated results
+results/**
+
+# Keep curated public results
+!results/README.md
+!results/reported/
+!results/reported/**

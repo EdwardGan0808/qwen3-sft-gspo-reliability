@@ -1,0 +1,13 @@
+# Core dependencies
+
+numpy
+datasets
+transformers==5.16.1
+peft==0.20.0
+trl==1.6.0
+accelerate
+tqdm
+safetensors
+
+# PyTorch is intentionally not pinned here because the appropriate
+# installation depends on the user's CUDA environment.
