@@ -108,6 +108,12 @@ To diagnose an SFT checkpoint, add:
 --adapter_path PATH_TO_ADAPTER
 ```
 
+## Evidence and reproducibility boundary
+
+The main table is backed by the four `*_metrics.json` files in [main_evaluation](results/reported/main_evaluation/). Each uses 500 validation examples; strict/relaxed accuracy is reported separately. The [checkpoint screening](results/reported/Checkpoint_screening/) uses only 100 examples and should not be mixed into the main comparison.
+
+The [GSPO pilot](results/reported/gspo_pilot/) and [sampling diagnostic](results/reported/sampling_diagnostic/) answer different questions and use different evaluation sizes. Adapters, downloaded models and processed datasets are not shipped. Reproduction requires rebuilding those artifacts; merely cloning the repository is insufficient. Metrics were cross-checked during documentation maintenance; training and GPU inference were not rerun.
+
 ## Hardware
 
 Experiments were conducted on an NVIDIA GeForce RTX 5070 Ti using bfloat16 precision.
